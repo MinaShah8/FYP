@@ -1,0 +1,11 @@
+/* src/components/SelectedItems.css */
+.selected-items-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-area {
+  flex: 1; /* Takes up remaining space */
+  background: white;
+}

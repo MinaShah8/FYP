@@ -1,0 +1,179 @@
+/* src/components/Profile.css */
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+}
+
+.profile-content {
+  flex: 1;
+  display: flex;
+  padding: 30px;
+  gap: 40px;
+  background-color: #f9f9f9;
+}
+
+.profile-form-wrapper {
+  flex: 1;
+  max-height: calc(100vh - 220px); /* Adjusted for header/footer */
+  overflow-y: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 15px;
+  color: #2c3e50;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #d3d3d3;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+  max-width: 350px;
+  background-color: #f8f8f8;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.form-group button {
+  padding: 10px 20px;
+  background-color: #3498db;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 140px;
+  margin-top: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.form-group button:hover {
+  background-color: #2980b9;
+}
+
+.form-group ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 8px;
+}
+
+.form-group li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #34495e;
+}
+
+.form-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.profile-preview {
+  flex: 1;
+  padding: 25px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+}
+
+.resume-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 15px;
+}
+
+.resume-photo {
+  margin-right: 25px;
+}
+
+.preview-photo {
+  max-width: 120px;
+  max-height: 120px;
+  border-radius: 50%;
+  border: 3px solid #3498db;
+}
+
+.resume-title h1 {
+  font-size: 32px;
+  color: #2c3e50;
+  margin: 0;
+  font-weight: 700;
+}
+
+.resume-title h2 {
+  font-size: 20px;
+  color: #7f8c8d;
+  margin: 5px 0 0;
+  font-weight: 500;
+}
+
+.resume-body {
+  line-height: 1.7;
+}
+
+.resume-section {
+  margin-bottom: 25px;
+}
+
+.resume-section h3 {
+  font-size: 22px;
+  color: #2c3e50;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.resume-section p,
+.resume-section ul {
+  font-size: 15px;
+  color: #34495e;
+}
+
+.resume-section ul {
+  padding-left: 20px;
+}
+
+.resume-section li {
+  margin-bottom: 10px;
+}

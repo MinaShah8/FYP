@@ -1,0 +1,32 @@
+/* src/components/Dashboard.css */
+.dashboard {
+  min-height: 100vh;
+  background: white;
+}
+
+.banner {
+  background-image: url('https://scholarships360.onrender.com/Animations/background.png');
+  background-size: cover;
+  background-position: center;
+  height: 400px; /* Adjust based on image aspect ratio */
+  padding: 50px;
+  text-align: left;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the button horizontally */
+}
+
+.banner button {
+  background: #00bfff; /* Cyan to match design */
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  position: relative; /* Remove absolute positioning */
+  bottom: auto;
+  right: auto;
+  font-size: 16px;
+  font-weight: bold;
+}

@@ -1,0 +1,39 @@
+/* src/components/Header.css */
+header {
+  background: black;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+  margin-right: 20px; /* Space between logo and nav */
+}
+
+nav {
+  display: flex;
+  flex: 1;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.search-bar {
+  width: 200px;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
